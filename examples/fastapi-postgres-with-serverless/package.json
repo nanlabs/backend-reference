@@ -18,7 +18,7 @@
   "homepage": "https://github.com/nanlabs/devops-reference#readme",
   "devDependencies": {
     "serverless": "^4.45.0",
-    "serverless-offline": "^14.8.3",
+    "serverless-offline": "^14.8.5",
     "serverless-python-requirements": "^6.1.2"
   }
 }
